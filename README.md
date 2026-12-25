@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong><a href="https://github.com/Amar-cmd/ember-windows/releases/download/v4.1.0/Ember-4.1.0-Windows.zip">Download for Windows ↓</a></strong> &nbsp; · &nbsp;
-  <a href="https://github.com/Amar-cmd/ember-windows/releases/latest">Release notes &amp; SHA-256</a> &nbsp; · &nbsp;
+  <a href="https://github.com/Amar-cmd/ember-windows/releases/latest">Release notes</a> &nbsp; · &nbsp;
   <a href="docs/guide.md">Setup guide</a> &nbsp; · &nbsp;
   <a href="https://github.com/Amar-cmd/ember-windows/issues/new/choose">Report a bug</a>
 </p>
@@ -13,7 +13,7 @@
 
 **Windows 10 or 11** · .NET Framework 4.8 or later · Portable · [MIT license](LICENSE)
 
-1. Download `Ember-4.1.0-Windows.zip`. The EXE is **unsigned**. [Verify the ZIP](docs/guide.md#check-the-download) before opening it.
+1. Download `Ember-4.1.0-Windows.zip`. The EXE is **unsigned**. Windows may show a warning.
 2. Extract the folder and run **Ember.exe**. Exit any older version from the tray first.
 3. In **Cursors**, choose a glow and move over the preview. Select **Use on desktop** to apply the set. **Restore** brings back your Windows cursors.
 

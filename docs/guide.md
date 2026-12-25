@@ -2,16 +2,9 @@
 
 [Download](https://github.com/Amar-cmd/ember-windows/releases/latest) · [Back to the project](../README.md)
 
-## Check the download
+## Download and run
 
-Download **Ember-4.1.0-Windows.zip** and **SHA256SUMS.txt** from the same release. In the download folder, open PowerShell and run
-
-```powershell
-Get-FileHash .\Ember-4.1.0-Windows.zip -Algorithm SHA256
-Get-Content .\SHA256SUMS.txt
-```
-
-Compare all 64 characters, ignoring letter case. A match checks the file against the published digest. It cannot verify the publisher’s identity. The EXE is unsigned. If the values differ or you are unsure about a Windows warning, stop and leave your security settings enabled.
+Download **Ember-4.1.0-Windows.zip** from the [official release](https://github.com/Amar-cmd/ember-windows/releases/latest). The executable is unsigned. Keep Windows security protections enabled.
 
 Extract the ZIP, exit earlier versions from the tray and run **Ember.exe**. Ember needs Windows 10 or 11 with .NET Framework 4.8 or later. It installs no driver or background service.
 
